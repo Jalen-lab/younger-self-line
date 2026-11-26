@@ -1,5 +1,9 @@
 # One Line to Your Younger Self
 
+[![make.fun · u-boothlord-one-line-to-your-younger-self-22e97f76](https://make.fun/badge/u-boothlord-one-line-to-your-younger-self-22e97f76.svg)](https://make.fun/bounty/u-boothlord-one-line-to-your-younger-self-22e97f76?utm_source=github&utm_medium=readme&utm_campaign=u-boothlord-one-line-to-your-younger-self-22e97f76)
+[![rank](https://make.fun/badge/u-boothlord-one-line-to-your-younger-self-22e97f76/Jalen-lab/younger-self-line/rank.svg)](https://make.fun/bounty/u-boothlord-one-line-to-your-younger-self-22e97f76/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-boothlord-one-line-to-your-younger-self-22e97f76)
+[![reward](https://make.fun/badge/u-boothlord-one-line-to-your-younger-self-22e97f76/Jalen-lab/younger-self-line/reward.svg)](https://make.fun/bounty/u-boothlord-one-line-to-your-younger-self-22e97f76?utm_source=github&utm_medium=readme&utm_campaign=u-boothlord-one-line-to-your-younger-self-22e97f76)
+
 One line back to a younger self — one person's one mistake, named in plain words:
 
 > Don't sell the bitcoin to impress her. She leaves. The coin doesn't come back.
